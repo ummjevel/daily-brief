@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-11-27T12:25:04.279174+09:00",
+  "last_run": "2026-11-30T11:22:01.012637+09:00",
   "english": {
     "covered_phrases": [
       {
@@ -286,6 +286,10 @@
       {
         "phrase": "Let's not put all our eggs in one basket",
         "date": "2026-11-27"
+      },
+      {
+        "phrase": "I'll take it from here.",
+        "date": "2026-11-30"
       }
     ]
   },
@@ -1341,6 +1345,12 @@
         "pinyin": "Xiànzài jǐ diǎn?",
         "category": "시간·날짜",
         "date": "2026-11-27"
+      },
+      {
+        "sentence": "这周",
+        "pinyin": "zhè zhōu",
+        "category": "시간·날짜",
+        "date": "2026-11-30"
       }
     ],
     "covered_hanzi": [
@@ -2043,6 +2053,10 @@
       {
         "char": "现",
         "date": "2026-11-27"
+      },
+      {
+        "char": "这",
+        "date": "2026-11-30"
       }
     ]
   },
@@ -2922,6 +2936,11 @@
         "url": "https://www.hankyung.com/article/2026112625776",
         "title": "'이 시나리오면 2028년 먹구름'…한국은행이 보낸 경고 [분석+]",
         "date": "2026-11-27"
+      },
+      {
+        "url": "https://www.hankyung.com/article/2026112972661",
+        "title": "반도체 호황에 더 번 돈 576조…기업 57%·정부 31%·가계 7% 돌아가",
+        "date": "2026-11-30"
       }
     ]
   }
