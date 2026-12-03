@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-03T01:32:31.868718+09:00",
+  "last_run": "2026-12-04T05:50:00.208844+09:00",
   "english": {
     "covered_phrases": [
       {
@@ -298,6 +298,10 @@
       {
         "phrase": "Let's ship it.",
         "date": "2026-12-03"
+      },
+      {
+        "phrase": "I may be missing something, but...",
+        "date": "2026-12-04"
       }
     ]
   },
@@ -1371,6 +1375,12 @@
         "pinyin": "Wǒ zài jiā",
         "category": "위치·방향",
         "date": "2026-12-03"
+      },
+      {
+        "sentence": "西边",
+        "pinyin": "xībiān",
+        "category": "위치·방향",
+        "date": "2026-12-04"
       }
     ],
     "covered_hanzi": [
@@ -2085,6 +2095,10 @@
       {
         "char": "在",
         "date": "2026-12-03"
+      },
+      {
+        "char": "西",
+        "date": "2026-12-04"
       }
     ]
   },
@@ -2979,6 +2993,11 @@
         "url": "https://www.hankyung.com/article/2026120254431",
         "title": "韓 잠재성장률, 2000년대 들어 첫 반등",
         "date": "2026-12-03"
+      },
+      {
+        "url": "https://www.hankyung.com/article/202612036288i",
+        "title": "AI가 바꾼 석유기업 성장 공식…원유 대신 전력사업 키운다 [김주완의 글로벌머니 X파일]",
+        "date": "2026-12-04"
       }
     ]
   }
