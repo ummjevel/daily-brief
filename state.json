@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-10T18:09:08.381968+09:00",
+  "last_run": "2026-12-11T19:45:22.767832+09:00",
   "english": {
     "covered_phrases": [
       {
@@ -318,6 +318,10 @@
       {
         "phrase": "Let's put some guardrails around this.",
         "date": "2026-12-10"
+      },
+      {
+        "phrase": "I don't want to put words in your mouth, but...",
+        "date": "2026-12-11"
       }
     ]
   },
@@ -1421,6 +1425,12 @@
         "pinyin": "dǎ bā zhé",
         "category": "쇼핑·돈",
         "date": "2026-12-10"
+      },
+      {
+        "sentence": "收钱",
+        "pinyin": "shōu qián",
+        "category": "쇼핑·돈",
+        "date": "2026-12-11"
       }
     ],
     "covered_hanzi": [
@@ -2155,6 +2165,10 @@
       {
         "char": "折",
         "date": "2026-12-10"
+      },
+      {
+        "char": "收",
+        "date": "2026-12-11"
       }
     ]
   },
@@ -3074,6 +3088,11 @@
         "url": "https://www.hankyung.com/article/202612102181i",
         "title": "고금리·미중 갈등·AI 피크아웃… 내년 기업 5대 악재 연쇄 충격 온다",
         "date": "2026-12-10"
+      },
+      {
+        "url": "https://www.hankyung.com/article/2026121150691",
+        "title": "中, 수출보다 내수·고용 '무게추'…경제 불균형 바로잡는다",
+        "date": "2026-12-11"
       }
     ]
   }
